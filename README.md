@@ -18,6 +18,34 @@ Start a new session and try this prompt.
 
 > $writing-clearly-and-concisely Revise this abstract for a systems conference. Keep every citation and numerical result. Explain any change that affects the strength of a claim.
 
+## Install in Claude Code
+
+Choose one [Claude Code skill location](https://code.claude.com/docs/en/skills). These commands work on macOS and Linux. Keep the clone in place so the link can find the skill and any private references you import later.
+
+### All projects on this machine
+
+```sh
+git clone https://github.com/minghui-liu/the-elements-of-style-4e.git "$HOME/the-elements-of-style-4e"
+mkdir -p "$HOME/.claude/skills"
+ln -s "$HOME/the-elements-of-style-4e/skills/writing-clearly-and-concisely" "$HOME/.claude/skills/"
+```
+
+### Current project only
+
+Run these commands from the project root. Skip the clone if you already installed the Codex skill here.
+
+```sh
+git clone https://github.com/minghui-liu/the-elements-of-style-4e.git
+mkdir -p .claude/skills
+ln -s ../../the-elements-of-style-4e/skills/writing-clearly-and-concisely .claude/skills/
+```
+
+### Try it
+
+Start Claude Code in your project and enter this command with a paragraph to edit.
+
+> /writing-clearly-and-concisely Tighten this paragraph without changing the strength of the claim. “It is important to note that caching may explain the observed drop in latency.”
+
 ## Optional private reference
 
 The skill works without a PDF. The importer accepts a personal copy of the 82-page fourth edition Acrobat Web Capture PDF. Run it from the cloned repository with Python 3.10 or later.
