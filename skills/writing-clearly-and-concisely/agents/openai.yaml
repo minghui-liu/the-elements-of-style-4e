@@ -1,0 +1,4 @@
+interface:
+  display_name: "The Elements of Style · Fourth Edition"
+  short_description: "Edit English prose for clarity, precision, and rhythm"
+  default_prompt: "Use $writing-clearly-and-concisely to revise this passage while preserving my voice, technical terms, and strength of evidence."
